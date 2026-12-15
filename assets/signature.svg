@@ -1,6 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="340" height="64" viewBox="0 0 340 64" fill="none" role="img" aria-labelledby="title">
-  <title id="title">MRF — turning ideas into useful tools.</title>
-  <path d="M42 21H130M210 21H298" stroke="#83B8C2" stroke-opacity=".5"/>
-  <text x="170" y="27" fill="#79CFC3" text-anchor="middle" font-family="Consolas, monospace" font-size="19" font-weight="700" letter-spacing="5">MRF</text>
-  <text x="170" y="53" fill="#8999AD" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12">turning ideas into useful tools.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 96">
+  <title>MRF</title>
+  <style>
+    svg { color: #a13e25 }
+    @media (prefers-color-scheme: dark) { svg { color: #e99875 } }
+    @media (prefers-reduced-motion: no-preference) {
+      .ink { stroke-dasharray: 1; animation: write 1.6s ease-out }
+      @keyframes write { from { stroke-dashoffset: 1 } to { stroke-dashoffset: 0 } }
+    }
+  </style>
+  <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5 52h142m226 0h142" opacity=".6"/>
+    <path id="mark" pathLength="1" stroke-width="3.5" d="M168 69Q189 64 209 21L197 65Q219 28 232 15Q210 87 231 61L260 17 239 71M244 34C268 2 311 17 254 46Q269 44 280 72M279 68Q292 35 310 15M281 28Q315 12 352 13M278 49L323 38M204 85Q260 67 337 66" stroke-opacity=".45"/>
+    <use href="#mark" class="ink"/>
+  </g>
 </svg>

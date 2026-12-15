@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="40" viewBox="0 0 96 40">
+  <title>Email</title>
+  <style>
+    svg { color: #302d27 }
+    rect { fill: #faf7f0; stroke: #bdb5a6 }
+    @media (prefers-color-scheme: dark) {
+      svg { color: #f2eada }
+      rect { fill: #201f1d; stroke: #655f56 }
+    }
+  </style>
+  <rect x="1" y="1" width="94" height="38" rx="4"/>
+  <text x="15" y="26" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="16" fill="currentColor">Email</text>
+  <path d="M67 25l10-10m-10 0h10v10" stroke="currentColor" fill="none" stroke-width="1.7"/>
+</svg>

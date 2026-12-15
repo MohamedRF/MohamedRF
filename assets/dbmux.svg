@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -5 428 324" role="img" aria-labelledby="title">
+  <title id="title">DBMux • Coding agents can inspect schemas and run bounded queries through one gateway. Database credentials stay on your server.</title>
+  <style>
+    svg { color: #332e27; font-family: 'Segoe UI', Arial, sans-serif }
+    .panel { fill: #faf7f0; stroke: #d9d3c8 }
+    .heading { fill: currentColor; font-family: Georgia, 'Times New Roman', serif }
+    .body { fill: #49453e }
+    .accent { color: #a13e25 }
+    @media (prefers-color-scheme: dark) {
+      svg { color: #f2eada }
+      .panel { fill: #201f1d; stroke: #45413a }
+      .body { fill: #d1cdc4 }
+      .accent { color: #e99875 }
+    }
+  </style>
+  <rect class="panel" x="1" y="1" width="418" height="312" rx="4"/>
+  <g stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M25 68H395" opacity=".25" stroke-dasharray="3 6"/>
+    <path class="accent" d="M125 68h165m-133-5 5 5-5 5m104-10 5 5-5 5"/>
+    <path d="M210 29 249 49v38l-39 20-39-20V49Z" class="panel accent" style="stroke:currentColor"/>
+    <path d="M194 68l11 10 21-22" stroke-width="4"/>
+    <rect x="51" y="40" width="74" height="56" rx="6"/>
+    <path d="M67 57l12 11-12 11m20 0h19"/>
+    <ellipse cx="322" cy="46" rx="32" ry="11"/>
+    <path d="M290 46v43c0 15 64 15 64 0V46m-64 21c0 15 64 15 64 0"/>
+    <path class="accent" d="M372 151l18-18m-16 0h16v16" stroke-width="2.5"/>
+  </g>
+  <text x="24" y="155" font-size="31" font-weight="700" class="heading">DBMux</text>
+  <text x="25" y="188" font-size="17" class="body">
+    <tspan x="25" dy="0">Coding agents can inspect schemas and</tspan>
+    <tspan x="25" dy="24">run bounded queries through one gateway.</tspan>
+    <tspan x="25" dy="24">Database credentials stay on your server.</tspan>
+  </text>
+  <text class="accent" x="25" y="283" font-family="Consolas, monospace" fill="currentColor" font-size="15">TypeScript  /  MCP  /  PostgreSQL + Oracle</text>
+</svg>

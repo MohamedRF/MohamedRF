@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -5 428 124">
+  <title>System design • I design APIs and connect services across application boundaries.</title>
+  <style>
+    svg { color: #332e27; font-family: 'Segoe UI', Arial, sans-serif }
+    .panel { fill: #faf7f0; stroke: #d9d3c8 }
+    .heading { fill: currentColor; font-family: Georgia, 'Times New Roman', serif }
+    .body { fill: #49453e }
+    .accent { color: #a13e25 }
+    @media (prefers-color-scheme: dark) {
+      svg { color: #f2eada }
+      .panel { fill: #201f1d; stroke: #45413a }
+      .body { fill: #d1cdc4 }
+      .accent { color: #e99875 }
+    }
+  </style>
+  <rect class="panel" x="1" y="1" width="418" height="112" rx="4"/>
+  <g class="accent" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="40" y="26" width="28" height="18" rx="4"/>
+    <path d="M54 44v12M29 70V56h50v14M54 56v14"/>
+    <rect x="20" y="70" width="18" height="16" rx="3"/><rect x="45" y="70" width="18" height="16" rx="3"/><rect x="70" y="70" width="18" height="16" rx="3"/>
+  </g>
+  <text x="106" y="36" font-size="22" font-weight="700" class="heading">System design</text>
+  <text x="106" y="65" font-size="17" class="body">I design APIs and connect services<tspan x="106" dy="23">across application boundaries.</tspan></text>
+</svg>

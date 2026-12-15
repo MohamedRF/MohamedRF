@@ -1,233 +1,119 @@
 <p align="center">
-  <img src="./assets/wave.svg" width="100%" alt="A teal and violet wave" />
-</p>
-
-<h1 align="center">Hi, I'm Mohamed Rasik Farid 👋</h1>
-
-<p align="center">
-  <strong>Software Architect</strong><br />
-  <sub>Enterprise systems · Full-stack development · Pursuing AI engineering</sub>
+  <img src="./assets/architecture.svg" width="100%" alt="Mohamed Rasik Farid, Software Architect · System Design · Applied AI" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=79CFC3&center=true&vCenter=true&width=700&height=50&lines=Enterprise+Systems+%26+Full-Stack+Development;Pursuing+AI+Engineering;LLM+Applications+%C2%B7+RAG+%C2%B7+AI+Agents;Turning+Ideas+Into+Useful+Tools" alt="Animated typing: Enterprise Systems and Full-Stack Development, Pursuing AI Engineering, LLM Applications, RAG, AI Agents, Turning Ideas Into Useful Tools" />
+  <a href="https://mohamedrasikfarid.vercel.app/"><img src="./assets/portfolio.svg" width="98" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/mohamedrasikfarid/"><img src="./assets/linkedin.svg" width="96" alt="LinkedIn" /></a>
+  <a href="mailto:mohamedrasikfarid.tech@gmail.com"><img src="./assets/email.svg" width="77" alt="Email" /></a>
+</p>
+
+<p>I'm Mohamed Rasik Farid, a <strong>Software Architect at Anna University, Chennai</strong>, with 7+ years of experience building enterprise applications, APIs and database-backed systems.</p>
+
+<p>My work spans system design, full-stack development and production reliability for academic, administrative and payment platforms. I also build open-source tools that connect AI assistants to source code, databases and desktop applications.</p>
+
+<h2>What I design and build</h2>
+
+<p align="center">
+  <img src="./assets/system-design.svg" width="370" alt="System design. I design APIs and connect services across application boundaries." />
+  <img src="./assets/enterprise.svg" width="370" alt="Enterprise engineering. I build academic platforms with sign-in and payment integrations." />
+  <img src="./assets/database.svg" width="370" alt="Database engineering. I model data and tune queries in Oracle and PostgreSQL." />
+  <img src="./assets/applied-ai.svg" width="370" alt="Applied AI. I build MCP tools that help agents search code and query databases." />
+</p>
+
+<h2>Featured open-source projects</h2>
+
+<p align="center">
+  <a href="https://github.com/MohamedRF/ContextForge"><img src="./assets/contextforge.svg" width="370" alt="ContextForge on GitHub. Local Rust search engine for coding assistants with file and line references." /></a>
+  <a href="https://github.com/MohamedRF/DBMux"><img src="./assets/dbmux.svg" width="370" alt="DBMux on GitHub. MCP gateway for scoped access to PostgreSQL and Oracle development databases." /></a>
+  <a href="https://github.com/MohamedRF/AssetNest"><img src="./assets/assetnest.svg" width="370" alt="AssetNest on GitHub. Self-hosted inventory and equipment tracking with QR labels." /></a>
+  <a href="https://github.com/MohamedRF/VLMux"><img src="./assets/vlmux.svg" width="370" alt="VLMux on GitHub. Python runtime for vision-language models operating browsers and desktops." /></a>
 </p>
 
 <p align="center">
-  <img src="./assets/sparkles.svg" width="180" alt="Animated sparkles" />
+  <a href="https://github.com/MohamedRF/ContextForge#desktop-preview">ContextForge desktop</a> ·
+  <a href="https://github.com/MohamedRF/DBMux#inside-the-workspace">DBMux screenshots</a> ·
+  <a href="https://github.com/MohamedRF/AssetNest#product-tour">AssetNest tour</a>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Open_to_collaborate-79cfc3?style=for-the-badge" alt="Open to collaborate" />
-  <img src="https://komarev.com/ghpvc/?username=MohamedRF&amp;label=Profile%20Views&amp;color=79cfc3&amp;style=for-the-badge" alt="Profile views" />
-</p>
+<h2>System design in practice</h2>
+
+<p><strong>How do I keep a code index up to date?</strong><br />
+<a href="https://github.com/MohamedRF/ContextForge/blob/main/docs/architecture.md">ContextForge</a> hashes eligible files on each indexing run. A single SQLite transaction updates changed records and removes deleted paths. This keeps writes small while still checking the full source tree.</p>
+
+<p><strong>What happens when database permissions change?</strong><br />
+<a href="https://github.com/MohamedRF/DBMux#how-it-works">DBMux</a> checks both the developer’s token and the connection’s permissions on every call. An operation must be allowed by both, so revoking a grant takes effect on the next request.</p>
+
+<p><strong>How do I keep inventories separate?</strong><br />
+<a href="https://github.com/MohamedRF/AssetNest/blob/master/docs/ARCHITECTURE.md">AssetNest</a> verifies workspace access on the server. A workspace ID tells the API which inventory to look up. The user’s permissions determine what they can see or change.</p>
+
+<p><strong>Where should an AI agent’s proposed action be checked?</strong><br />
+<a href="https://github.com/MohamedRF/VLMux/blob/main/docs/architecture.md">VLMux</a> checks the action format, screen coordinates and local policy before sending a command to the browser or desktop. Different models go through the same checks.</p>
+
+<h2>Technology ecosystem</h2>
 
 <p align="center">
-  <a href="https://mohamedrasikfarid.vercel.app/">Portfolio ↗</a>
-  &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/mohamedrasikfarid/">LinkedIn ↗</a>
-  &nbsp;·&nbsp;
-  <a href="mailto:mohamedrasikfarid.tech@gmail.com">Email ↗</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/MohamedRF?tab=repositories">My projects ↗</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/MohamedRF?tab=stars">Things I find interesting ↗</a>
-</p>
-
-<p align="center"><sub><strong>Now:</strong> Building VLMux · DBMux &nbsp;·&nbsp; <strong>Exploring:</strong> LLM applications · RAG · AI agents</sub></p>
-
-<p align="center">
-  <a href="https://buymeacoffee.com/mohamedrf"><img src="https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&emoji=%E2%98%95&slug=mohamedrf&button_colour=79cfc3&font_colour=0d1117&font_family=Inter&outline_colour=0d1117&coffee_colour=0d1117" alt="Buy me a coffee — support MohamedRF" height="40" /></a>
+  <img src="./assets/devicon/rust.svg" width="32" height="32" alt="Rust" />
+  <img src="./assets/devicon/python.svg" width="32" height="32" alt="Python" />
+  <img src="./assets/devicon/typescript.svg" width="32" height="32" alt="TypeScript" />
+  <img src="./assets/devicon/javascript.svg" width="32" height="32" alt="JavaScript" />
+  <img src="./assets/devicon/php.svg" width="32" height="32" alt="PHP" />
+  <img src="./assets/devicon/react.svg" width="32" height="32" alt="React" />
+  <img src="./assets/devicon/tailwindcss.svg" width="32" height="32" alt="Tailwind CSS" />
+  <img src="./assets/devicon/flutter.svg" width="32" height="32" alt="Flutter" />
+  <img src="./assets/devicon/laravel.svg" width="32" height="32" alt="Laravel" />
+  <img src="./assets/devicon/nodejs.svg" width="32" height="32" alt="Node.js" />
+  <img src="./assets/devicon/fastapi.svg" width="32" height="32" alt="FastAPI" />
+  <img src="./assets/devicon/oracle.svg" width="32" height="32" alt="Oracle" />
+  <img src="./assets/devicon/postgresql.svg" width="32" height="32" alt="PostgreSQL" />
+  <img src="./assets/devicon/mysql.svg" width="32" height="32" alt="MySQL" />
+  <img src="./assets/devicon/sqlite.svg" width="32" height="32" alt="SQLite" />
+  <img src="./assets/devicon/docker.svg" width="32" height="32" alt="Docker" />
+  <img src="./assets/devicon/linux.svg" width="32" height="32" alt="Linux" />
+  <img src="./assets/devicon/githubactions.svg" width="32" height="32" alt="GitHub Actions" />
+  <img src="./assets/devicon/git.svg" width="32" height="32" alt="Git" />
 </p>
 
 <details>
-  <summary>Contents</summary>
-
-  <p align="center">
-    <a href="#about">About</a> ·
-    <a href="#stack">Stack</a> ·
-    <a href="#activity">Activity</a> ·
-    <a href="#snake">Snake</a>
-  </p>
-</details>
-
-<hr />
-
-<p id="about"></p>
-
-<h3>About me · <code>profile.rs</code></h3>
-
-```rust
-#[derive(Debug)]
-struct SoftwareArchitect {
-    name: &'static str,
-    focus: &'static str,
-    background: &'static [&'static str],
-    strengths: &'static [&'static str],
-    exploring: &'static [&'static str],
-    github: &'static str,
-    linkedin: &'static str,
-    email: &'static str,
-}
-
-fn main() {
-    let me = SoftwareArchitect {
-        name: "Mohamed Rasik Farid",
-        focus: "Enterprise architecture → AI engineering",
-        background: &[
-            "Enterprise web apps", "Digital governance",
-            "Academic systems", "Payments & cloud services",
-        ],
-        strengths: &[
-            "Full-stack development", "API & system integration",
-            "Database architecture", "Technical leadership",
-        ],
-        exploring: &[
-            "LLM applications", "RAG & vector databases",
-            "AI agents", "Prompt engineering & automation",
-        ],
-        github: "github.com/MohamedRF",
-        linkedin: "linkedin.com/in/mohamedrasikfarid",
-        email: "mohamedrasikfarid.tech@gmail.com",
-    };
-
-    println!("{me:#?}");
-}
-```
-
-> Software Architect building enterprise systems across web, payments, and governance.
-> Currently moving into AI engineering — LLM applications, RAG, and AI agents.
-> I like turning complex systems into useful tools, then sharing what I build.
-
-<p id="stack"></p>
-
-<h3>Languages, frameworks &amp; tools</h3>
-
-<h4>Languages</h4>
-
-<p>
-  <img src="./assets/rust.svg" height="28" alt="Rust" />
-  <img src="./assets/python.svg" height="28" alt="Python" />
-  <img src="./assets/javascript.svg" height="28" alt="JavaScript" />
-  <img src="./assets/typescript.svg" height="28" alt="TypeScript" />
-  <img src="./assets/php.svg" height="28" alt="PHP" />
-  <img src="./assets/sql.svg" height="28" alt="SQL" />
-  <img src="./assets/html.svg" height="28" alt="HTML5" />
-  <img src="./assets/css.svg" height="28" alt="CSS3" />
-</p>
-
-<h4>Frameworks &amp; runtime</h4>
-
-<p>
-  <img src="./assets/react.svg" height="28" alt="React" />
-  <img src="./assets/nodejs.svg" height="28" alt="Node.js" />
-  <img src="./assets/express.svg" height="28" alt="Express" />
-  <img src="./assets/laravel.svg" height="28" alt="Laravel" />
-  <img src="./assets/fastapi.svg" height="28" alt="FastAPI" />
-  <img src="./assets/tailwind.svg" height="28" alt="Tailwind CSS" />
-</p>
-
-<h4>Libraries</h4>
-
-<p>
-  <img src="./assets/numpy.svg" height="28" alt="NumPy" />
-  <img src="./assets/pandas.svg" height="28" alt="pandas" />
-  <img src="./assets/axios.svg" height="28" alt="Axios" />
-</p>
-
-<h4>Databases</h4>
-
-<p>
-  <img src="./assets/oracle.svg" height="28" alt="Oracle" />
-  <img src="./assets/postgresql.svg" height="28" alt="PostgreSQL" />
-  <img src="./assets/mysql.svg" height="28" alt="MySQL" />
-</p>
-
-<h4>Development &amp; delivery</h4>
-
-<p>
-  <img src="./assets/git.svg" height="28" alt="Git" />
-  <img src="./assets/github.svg" height="28" alt="GitHub" />
-  <img src="./assets/docker.svg" height="28" alt="Docker" />
-  <img src="./assets/vscode.svg" height="28" alt="VS Code" />
-  <img src="./assets/postman.svg" height="28" alt="Postman" />
-  <img src="./assets/npm.svg" height="28" alt="npm" />
-  <img src="./assets/vite.svg" height="28" alt="Vite" />
-  <img src="./assets/github-actions.svg" height="28" alt="GitHub Actions" />
-  <img src="./assets/linux.svg" height="28" alt="Linux" />
-</p>
-
-<h4>Currently exploring</h4>
-
-<p>LLM applications · Generative AI · RAG · Vector databases · AI agents · Prompt engineering</p>
-
-<details>
-  <summary>Stack as text (for screen readers / search)</summary>
-
+  <summary>Languages, frameworks and tools by area</summary>
   <ul>
-    <li><strong>Languages:</strong> Rust · Python · JavaScript · TypeScript · PHP · SQL · HTML5 · CSS3</li>
-    <li><strong>Frameworks &amp; runtime:</strong> React · Node.js · Express · Laravel · FastAPI · Tailwind CSS</li>
-    <li><strong>Libraries:</strong> NumPy · pandas · Axios</li>
-    <li><strong>Databases:</strong> Oracle · PostgreSQL · MySQL</li>
-    <li><strong>Dev &amp; delivery:</strong> Git · GitHub · Docker · VS Code · Postman · npm · Vite · GitHub Actions · Linux</li>
+    <li><strong>Languages</strong> · Rust, Python, TypeScript, JavaScript, PHP, SQL, HTML and CSS</li>
+    <li><strong>Frontend and mobile</strong> · React, Tailwind CSS, Flutter and Vite</li>
+    <li><strong>Backend</strong> · Laravel, Node.js, Express and FastAPI</li>
+    <li><strong>Databases</strong> · Oracle, PostgreSQL, MySQL and SQLite</li>
+    <li><strong>Infrastructure</strong> · Docker, Linux, GitHub Actions and Git</li>
+    <li><strong>Applied AI</strong> · Model Context Protocol (MCP), LLM integration, AI agents and vision-language models</li>
   </ul>
 </details>
 
-<p id="activity"></p>
+<p><strong>Currently exploring</strong> · Retrieval-augmented generation (RAG) and vector search for source code.</p>
 
-<h3>📊 GitHub activity</h3>
-
-<p align="center">
-  <a href="https://github.com/MohamedRF?tab=overview#js-contribution-activity">View my contribution activity on GitHub</a>
-</p>
-
-<p id="snake"></p>
-
-<h3>🐍 Contribution Snake</h3>
+<h2>Latest project activity</h2>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MohamedRF/MohamedRF/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MohamedRF/MohamedRF/output/github-snake.svg" />
-    <img src="https://raw.githubusercontent.com/MohamedRF/MohamedRF/output/github-snake.svg" width="100%" alt="An animated snake eating MohamedRF's GitHub contribution graph" />
-  </picture>
-</p>
-
-<p align="center"><sub>One contribution at a time. One hungry snake.</sub></p>
-<!-- If this image is blank, the snake hasn't been generated yet — run Actions → Generate contribution snake once. -->
-
-<p align="center">
-  <img src="./assets/divider-wave.svg" width="100%" alt="Animated divider wave" />
-</p>
-
-<p id="support"></p>
-
-<p align="center">
-  <img src="./assets/coffee-anim.svg" width="140" alt="Animated cup of coffee with steam" />
-</p>
-
-<h3 align="center">☕ Support my work</h3>
-
-<p align="center">
-  <strong>If my work helps you, a coffee keeps what I build next coming.</strong><br />
-  <sub>Open source, experiments, and tools — funded by readers like you.</sub>
+  <a href="https://github.com/MohamedRF?tab=repositories"><img src="https://raw.githubusercontent.com/MohamedRF/MohamedRF/output/projects.svg" width="100%" alt="Latest pushes and releases for my four featured projects. Browse all repositories on GitHub." /></a>
 </p>
 
 <p align="center">
-  <a href="https://buymeacoffee.com/mohamedrf"><img src="https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&emoji=%E2%98%95&slug=mohamedrf&button_colour=79cfc3&font_colour=0d1117&font_family=Inter&outline_colour=0d1117&coffee_colour=0d1117" alt="Buy me a coffee — support MohamedRF on Buy Me a Coffee" height="56" /></a>
+  <img src="https://raw.githubusercontent.com/MohamedRF/MohamedRF/output/chennai-coast.svg" width="100%" alt="Chennai Coast — weekly active days on GitHub. Terracotta bars mark weeks with contributions on all seven days." />
+  <br />
+  <a href="https://github.com/MohamedRF?tab=overview#js-contribution-activity">Contributions ↗</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/MohamedRF?tab=stars">Starred repositories ↗</a>
+</p>
+
+<h2 align="center">Let's build something useful.</h2>
+
+<p align="center">
+  <a href="https://mohamedrasikfarid.vercel.app/">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/mohamedrasikfarid/">LinkedIn</a> ·
+  <a href="mailto:mohamedrasikfarid.tech@gmail.com">Email</a>
 </p>
 
 <p align="center">
-  <a href="https://buymeacoffee.com/mohamedrf"><img src="https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy me a coffee badge" /></a>
-</p>
-
-<hr />
-
-<p align="center">
-  <sub>Thanks for stopping by. Let's build something useful.</sub><br />
-  <sub><a href="https://www.linkedin.com/in/mohamedrasikfarid/">Connect on LinkedIn ↗</a> · <a href="mailto:mohamedrasikfarid.tech@gmail.com">Email me ↗</a></sub>
+  <a href="https://buymeacoffee.com/mohamedrf"><img src="./assets/buy-me-a-coffee.svg" width="210" alt="Buy me a coffee" /></a>
 </p>
 
 <p align="center">
-  <img src="./assets/signature.svg" width="340" alt="MRF — turning ideas into useful tools." />
+  <img src="./assets/signature.svg" width="520" alt="MRF" />
 </p>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -5 428 324" role="img" aria-labelledby="title">
+  <title id="title">VLMux • Vision-language models can operate a browser or desktop. VLMux checks each action against local policy.</title>
+  <style>
+    svg { color: #332e27; font-family: 'Segoe UI', Arial, sans-serif }
+    .panel { fill: #faf7f0; stroke: #d9d3c8 }
+    .heading { fill: currentColor; font-family: Georgia, 'Times New Roman', serif }
+    .body { fill: #49453e }
+    .accent { color: #a13e25 }
+    @media (prefers-color-scheme: dark) {
+      svg { color: #f2eada }
+      .panel { fill: #201f1d; stroke: #45413a }
+      .body { fill: #d1cdc4 }
+      .accent { color: #e99875 }
+    }
+  </style>
+  <rect class="panel" x="1" y="1" width="418" height="312" rx="4"/>
+  <g stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M25 68H395" opacity=".25" stroke-dasharray="3 6"/>
+    <path class="accent" d="M125 68h165m-133-5 5 5-5 5m104-10 5 5-5 5"/>
+    <path d="M210 29 249 49v38l-39 20-39-20V49Z" class="panel accent" style="stroke:currentColor"/>
+    <path d="M194 68l11 10 21-22" stroke-width="4"/>
+    <path d="M57 68Q91 22 125 68Q91 114 57 68Z"/>
+    <circle cx="91" cy="68" r="12"/><circle cx="91" cy="68" r="5" fill="currentColor"/>
+    <rect x="290" y="40" width="74" height="56" rx="6"/>
+    <path d="M290 54h74m-66-7h1m6 0h1m13 16 5 22 5-7 9-3Z"/>
+    <path class="accent" d="M372 151l18-18m-16 0h16v16" stroke-width="2.5"/>
+  </g>
+  <text x="24" y="155" font-size="31" font-weight="700" class="heading">VLMux</text>
+  <text x="25" y="188" font-size="17" class="body">
+    <tspan x="25" dy="0">Vision-language models can operate a</tspan>
+    <tspan x="25" dy="24">browser or desktop. VLMux checks each</tspan>
+    <tspan x="25" dy="24">action against local policy.</tspan>
+  </text>
+  <text class="accent" x="25" y="283" font-family="Consolas, monospace" fill="currentColor" font-size="15">Python  /  Browser  /  Desktop</text>
+</svg>
