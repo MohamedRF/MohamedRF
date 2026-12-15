@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="200" viewBox="0 0 880 200">
+<svg xmlns="http://www.w3.org/2000/svg" id="still" width="880" height="200" viewBox="0 0 880 200">
   <title>245 active days over 53 calendar weeks</title>
   <desc>Weekly active days from oldest to newest. 5, 2, 0, 4, 3, 6, 4, 3, 3, 5, 4, 4, 6, 6, 3, 5, 4, 4, 1, 4, 3, 5, 3, 4, 5, 3, 5, 5, 6, 6, 5, 5, 6, 7, 5, 6, 6, 6, 7, 6, 6, 6, 6, 0, 5, 6, 6, 4, 5, 6, 7, 6, 2. Terracotta bars mark seven active days.</desc>
   <style>
@@ -11,7 +11,7 @@
       .accent { fill: #ff9868 }
     }
     @media (prefers-reduced-motion: no-preference) {
-      .boat { animation: sail 4.8s ease-out }
+      svg:not(:target) .boat { animation: sail 10s ease-in-out infinite alternate }
       @keyframes sail {
         from { transform: translate(-90px, 0) }
         45% { transform: translate(-49px, -2px) }
