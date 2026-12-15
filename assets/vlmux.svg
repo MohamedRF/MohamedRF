@@ -1,35 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -5 428 324" role="img" aria-labelledby="title">
-  <title id="title">VLMux • Vision-language models can operate a browser or desktop. VLMux checks each action against local policy.</title>
+<svg xmlns="http://www.w3.org/2000/svg" id="still" viewBox="-4 -5 428 324" role="img" aria-labelledby="title">
+  <title id="title">VLMux • Connect a vision-language model to a browser or desktop. VLMux checks each proposed action against local policy.</title>
   <style>
-    svg { color: #332e27; font-family: 'Segoe UI', Arial, sans-serif }
-    .panel { fill: #faf7f0; stroke: #d9d3c8 }
-    .heading { fill: currentColor; font-family: Georgia, 'Times New Roman', serif }
-    .body { fill: #49453e }
+    svg { color: #302d27; font-family: 'Segoe UI', Arial, sans-serif }
+    .paper { fill: #f4eedf }
+    .rust { fill: #cd5735 }
     .accent { color: #a13e25 }
     @media (prefers-color-scheme: dark) {
-      svg { color: #f2eada }
-      .panel { fill: #201f1d; stroke: #45413a }
-      .body { fill: #d1cdc4 }
-      .accent { color: #e99875 }
+      svg { color: #efe4ce }
+      .paper { fill: #201f1d }
+      .detail { stroke: #201f1d }
+      .rust { fill: #e68559 }
+      .accent { color: #ff9868 }
+    }
+    svg:target { --motion: none }
+    @media (prefers-reduced-motion: no-preference) {
+      .scope { transform-origin: 310px 55px; animation: var(--motion, scan 10s ease-in-out infinite) }
+      @keyframes scan { 40% { transform: rotate(8deg) } 75% { transform: rotate(-6deg) } }
+      .waves { animation: var(--motion, waves 5s ease-in-out infinite alternate) }
+      @keyframes waves { to { transform: translateX(9px) } }
     }
   </style>
-  <rect class="panel" x="1" y="1" width="418" height="312" rx="4"/>
-  <g stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M25 68H395" opacity=".25" stroke-dasharray="3 6"/>
-    <path class="accent" d="M125 68h165m-133-5 5 5-5 5m104-10 5 5-5 5"/>
-    <path d="M210 29 249 49v38l-39 20-39-20V49Z" class="panel accent" style="stroke:currentColor"/>
-    <path d="M194 68l11 10 21-22" stroke-width="4"/>
-    <path d="M57 68Q91 22 125 68Q91 114 57 68Z"/>
-    <circle cx="91" cy="68" r="12"/><circle cx="91" cy="68" r="5" fill="currentColor"/>
-    <rect x="290" y="40" width="74" height="56" rx="6"/>
-    <path d="M290 54h74m-66-7h1m6 0h1m13 16 5 22 5-7 9-3Z"/>
-    <path class="accent" d="M372 151l18-18m-16 0h16v16" stroke-width="2.5"/>
+  <defs>
+    <pattern id="dots" width="3" height="3" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r=".65" fill="#272822"/>
+    </pattern>
+  </defs>
+  <rect class="paper" width="420" height="314" rx="5"/>
+  <g fill="currentColor">
+    <circle class="rust" cx="119" cy="62" r="47"/>
+    <circle cx="119" cy="62" r="47" fill="url(#dots)" opacity=".38"/>
+    <path class="paper" d="M0 86h420v24H0z"/>
+    <path d="M0 86H420" fill="none" stroke="currentColor"/>
+    <path class="waves" d="M9 92h50m15 0h66m21 0h35m16 0h56m24 0h30m20 0h57M50 97h49m16 0h44m24 0h76m16 0h26m14 0h68M20 103h49m22 0h48m10 0h67m11 0h41m22 0h37m15 0h57" fill="none" stroke="currentColor" opacity=".7"/>
+    <path d="M0 68l23 6 14-3 17 8 33 6H0zM202 105l76-15 59 4 12-7 27 1 15-8 29-5v37H238Z"/>
+    <path d="M310 54l-26 44m26-44 30 43m-30-43v39" stroke="currentColor" stroke-width="4" fill="none"/>
+    <g class="scope">
+      <g transform="rotate(19 310 55)">
+        <path d="M238 44h71v21h-71zM309 48h30v13h-30zM339 51h13v7h-13zM235 41h6v27h-6z"/>
+        <path d="M247 49h55m12 3h20" class="detail" stroke="#f4eedf" stroke-width="1.5"/>
+        <path class="rust" d="M254 44h6v21h-6z"/>
+      </g>
+      <circle cx="310" cy="55" r="8"/><circle cx="310" cy="55" r="3" class="paper"/>
+    </g>
+    <path d="M74 46q9-3 14 3 7-9 17-8-11 4-16 13-5-7-15-8m51-16q6-1 11 3 5-8 14-6-10 1-13 10-5-6-12-7m51 29q5-1 8 3 5-7 12-6-7 3-11 9-4-5-9-6"/>
+    <path class="paper" d="M266 103h126l-22 2H276Z"/>
+    <text x="23" y="154" font-size="33" font-family="Georgia,serif">VLMux</text>
+    <path class="accent" d="M371 153l19-19m-17 0h17v17" stroke="currentColor" stroke-width="2.4" fill="none"/>
+    <text x="25" y="186" font-size="17">
+      <tspan x="25" dy="0">Connect a vision-language model to a</tspan>
+      <tspan x="25" dy="24">browser or desktop. VLMux checks each</tspan>
+      <tspan x="25" dy="24">proposed action against local policy.</tspan>
+    </text>
+    <path d="M25 254h370" stroke="currentColor" opacity=".28"/>
+    <text class="accent" x="25" y="285" fill="currentColor" font-family="Consolas,monospace" font-size="15">Python  /  Browser  /  Desktop</text>
   </g>
-  <text x="24" y="155" font-size="31" font-weight="700" class="heading">VLMux</text>
-  <text x="25" y="188" font-size="17" class="body">
-    <tspan x="25" dy="0">Vision-language models can operate a</tspan>
-    <tspan x="25" dy="24">browser or desktop. VLMux checks each</tspan>
-    <tspan x="25" dy="24">action against local policy.</tspan>
-  </text>
-  <text class="accent" x="25" y="283" font-family="Consolas, monospace" fill="currentColor" font-size="15">Python  /  Browser  /  Desktop</text>
 </svg>

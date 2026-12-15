@@ -1,14 +1,117 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 336" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" id="still" viewBox="0 0 1080 336" role="img" aria-labelledby="title desc">
   <title id="title">Mohamed Rasik Farid — Software Architect</title>
-  <desc id="desc">System Design and Applied AI. A two-colour illustration of the Chennai coast at sunrise.</desc>
+  <desc id="desc">System Design and Applied AI. The sun rises over Chennai as birds fly, coconut palms sway and a lighthouse beam turns above a boat on the waves.</desc>
   <style>
     svg { color: #272822; background: #f4eedf }
     .rust { fill: #ad4228 }
     .paper { fill: #f4eedf }
     .ink { fill: currentColor }
+    .beam, .halo, .wind { opacity: 0 }
+    @media (prefers-color-scheme: dark) {
+      svg { color: #efe4ce; background: #201f1d }
+      .paper { fill: #201f1d }
+      .rust { fill: #ff9868 }
+      #sun circle:first-child { fill: #e68559 }
+      #dots circle { fill: #272822 }
+      #reflection, .wind { stroke: #ff9868 }
+      .shore { stroke: #201f1d }
+    }
+    /* Inherit the still setting through the bird and palm instances. */
+    svg:target { --motion: none }
     @media (prefers-reduced-motion: no-preference) {
-      #birds { animation: glide 4s ease-out }
-      @keyframes glide { from { transform: translate(-24px, 9px) } }
+      /* One day takes 24 seconds. The sea masks the sun below the horizon. */
+      #sun { animation: var(--motion, daylight 24s linear -4.5s infinite) }
+      @keyframes daylight {
+        0%   { transform: translate(-72px, 188px) }
+        16%  { transform: translate(-54px, 49px) }
+        32%  { transform: translate(-31px, -9px) }
+        50%  { transform: translate(0, -34px) }
+        68%  { transform: translate(31px, -9px) }
+        84%  { transform: translate(54px, 49px) }
+        100% { transform: translate(72px, 188px) }
+      }
+
+      .flight {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: var(--motion, fly var(--time) linear var(--phase) infinite);
+      }
+      .returning { animation-direction: reverse }
+      @keyframes fly {
+        0%   { transform: translate(-82px, 8px); opacity: 0 }
+        10%  { opacity: 1 }
+        34%  { transform: translate(19px, var(--lift)) rotate(-7deg) }
+        63%  { transform: translate(105px, 3px) rotate(6deg) }
+        87%  { opacity: 1 }
+        100% { transform: translate(216px, -14px); opacity: 0 }
+      }
+      .wing { transform-origin: 14px 7px; animation: var(--motion, flap var(--beat) ease-in-out var(--phase) infinite) }
+      .right { --angle: 40deg }
+      @keyframes flap {
+        0%, 68%, 100% { transform: rotate(0deg) }
+        20% { transform: rotate(var(--angle, -40deg)) }
+        44% { transform: rotate(calc(var(--angle, -40deg) * -.34)) }
+      }
+
+      /* Tilt the trunk about its roots. The crown moves farther than the trunk. */
+      .trunk { transform-origin: 0 103px; animation: var(--motion, bend var(--breeze) ease-in-out var(--phase) infinite) }
+      .crown { animation: var(--motion, sway var(--breeze) ease-in-out var(--phase) infinite) }
+      @keyframes bend {
+        30% { transform: rotate(3.5deg) }
+        74% { transform: rotate(-1.6deg) }
+      }
+      @keyframes sway {
+        22% { transform: rotate(8deg) skewX(-6deg) }
+        48% { transform: rotate(2deg) }
+        70% { transform: rotate(-5deg) skewX(3deg) }
+        90% { transform: rotate(1deg) }
+      }
+      .wind { stroke-dasharray: 32 100; animation: var(--motion, gust 6s linear var(--phase) infinite) }
+      @keyframes gust {
+        0% { stroke-dashoffset: 32; opacity: 0 }
+        10%, 33% { opacity: .65 }
+        46%, 100% { stroke-dashoffset: -100; opacity: 0 }
+      }
+
+      /* Rotate in a flat plane, then foreshorten it towards the horizon. */
+      .beam { animation: var(--motion, spin 4s linear infinite) }
+      @keyframes spin {
+        from { transform: rotate(0deg); opacity: .9 }
+        to { transform: rotate(360deg); opacity: .9 }
+      }
+      .halo { animation: var(--motion, beacon 4s ease-in-out infinite) }
+      @keyframes beacon {
+        0%, 50%, 100% { opacity: .42 }
+        25% { opacity: .12 }
+        75% { opacity: 1 }
+      }
+
+      #boat { animation: var(--motion, sail 12s ease-in-out -7s infinite alternate) }
+      #boat g { transform-origin: 668px 231px; animation: var(--motion, bob 3s ease-in-out infinite) }
+      @keyframes sail {
+        from { transform: translateX(-80px) }
+        to { transform: translateX(86px) }
+      }
+      @keyframes bob {
+        25% { transform: translateY(-1px) rotate(-2.5deg) }
+        75% { transform: translateY(2px) rotate(2.5deg) }
+      }
+      .swell { animation: var(--motion, roll var(--period) ease-in-out var(--phase) infinite) }
+      @keyframes roll {
+        0%, 100% { transform: translate(-9px, 0); opacity: .6 }
+        32% { transform: translate(2px, -2px); opacity: 1 }
+        55% { transform: translate(11px, 0); opacity: .82 }
+        80% { transform: translate(-1px, 2px); opacity: .42 }
+      }
+      .foam { stroke-dasharray: 24 10 7 6; animation: var(--motion, tide 3s linear infinite) }
+      @keyframes tide { to { stroke-dashoffset: -47 } }
+      #reflection { animation: var(--motion, sunlight 24s linear -4.5s infinite) }
+      @keyframes sunlight {
+        0% { transform: translateX(-72px); opacity: 0 }
+        12%, 88% { opacity: .92 }
+        50% { opacity: .6 }
+        100% { transform: translateX(72px); opacity: 0 }
+      }
     }
   </style>
   <defs>
@@ -18,10 +121,21 @@
     <pattern id="dots" patternUnits="userSpaceOnUse" width="3" height="3">
       <circle cx="1" cy="1" r=".65" fill="currentColor"/>
     </pattern>
-    <path id="bird" d="M0 1Q8-2 14 5Q20-6 32-5Q21-3 15 9Q9 2 0 1"/>
+    <linearGradient id="light" x1="100%" x2="0%">
+      <stop stop-color="#ffcf75"/>
+      <stop offset="1" stop-color="#e6a83d" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#fffce1"/>
+      <stop offset=".36" stop-color="#ffcb68" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#ffba45" stop-opacity="0"/>
+    </radialGradient>
+    <g id="bird">
+      <path class="wing" d="M0 1Q8-2 15 6L15 9Q9 2 0 1"/>
+      <path class="wing right" d="M13 6Q20-6 32-5Q21-3 15 9Z"/>
+    </g>
     <path id="frond" d="M0 0Q15-34 53-18L43-18l5 3-10-3 5 5-11-6 4 5-10-5 4 4-8-2 3 4-8-2 3 3-7-1 1 3Z"/>
-    <g id="palm" fill="currentColor">
-      <path d="M-5 103Q8 45 0 0Q13 39 3 103Z"/>
+    <g id="fronds">
       <use href="#frond"/><use href="#frond" transform="rotate(40)"/>
       <use href="#frond" transform="rotate(86) scale(.8)"/>
       <use href="#frond" transform="rotate(-38) scale(.82)"/>
@@ -29,6 +143,12 @@
       <use href="#frond" transform="scale(-1 1) rotate(37)"/>
       <use href="#frond" transform="scale(-1 1) rotate(73) scale(.75)"/>
       <use href="#frond" transform="scale(-1 1) rotate(-27) scale(.9)"/>
+    </g>
+    <g id="palm" fill="currentColor">
+      <g class="trunk">
+        <path d="M-5 103Q8 45 0 0Q13 39 3 103Z"/>
+        <use class="crown" href="#fronds"/>
+      </g>
     </g>
     <path id="ripples" d="M0 0h42m6 0h21m14 0h50m-112 5h9m7 0h18m13 0h21m7 0h52M8 10h55m16 0h11m10 0h17m8 0h32"/>
   </defs>
@@ -42,33 +162,67 @@
     </g>
     <text x="49" y="297" class="ink" font-size="25">System Design<tspan class="rust">  /  </tspan>Applied AI</text>
   </g>
-  <circle cx="834" cy="169" r="113" fill="#cd5735"/>
-  <circle cx="834" cy="169" r="113" fill="url(#dots)" opacity=".38"/>
-  <g id="birds" class="ink">
-    <use href="#bird" x="618" y="106"/>
-    <use href="#bird" transform="translate(677 84) rotate(9) scale(.8)"/>
-    <use href="#bird" transform="translate(685 130) rotate(-6) scale(.6)"/>
-    <use href="#bird" transform="translate(574 146) scale(.52)"/>
+  <g id="sun">
+    <circle cx="834" cy="169" r="113" fill="#cd5735"/>
+    <circle cx="834" cy="169" r="113" fill="url(#dots)" opacity=".38"/>
+  </g>
+  <g class="ink">
+    <g class="flight" style="--time: 12s; --phase: -3.2s; --lift: -18px; --beat: 1.5s">
+      <use href="#bird" transform="translate(618 106)"/>
+    </g>
+    <g class="flight" style="--time: 8s; --phase: -4.1s; --lift: 9px; --beat: 1.2s">
+      <use href="#bird" transform="translate(640 65) rotate(9) scale(.8)"/>
+    </g>
+    <g class="flight" style="--time: 24s; --phase: -14s; --lift: -22px; --beat: 2s">
+      <use href="#bird" transform="translate(640 134) rotate(-6) scale(.6)"/>
+    </g>
+    <g class="flight returning" style="--time: 12s; --phase: -9.5s; --lift: -12px; --beat: 1s">
+      <use href="#bird" transform="translate(614 162) scale(.52)"/>
+    </g>
   </g>
   <path class="paper" d="M533 239h547v97H533z"/>
   <g stroke="currentColor" fill="none">
-    <path d="M535 239h545M605 235h69m18 0h15m-138 9h101m50 0h165"/>
-    <use href="#ripples" x="587" y="250"/>
-    <use href="#ripples" x="748" y="248"/>
-    <use href="#ripples" x="650" y="267"/>
-    <use href="#ripples" x="791" y="265"/>
-    <use href="#ripples" x="713" y="285"/>
-    <use href="#ripples" x="823" y="301"/>
-    <path d="M550 257h22m103 24h29m-16 6h16m51 15h48m-37 8h18m20 9h79"/>
+    <path d="M535 239h545"/>
+    <g class="swell" style="--period: 6s; --phase: -2s">
+      <path d="M605 235h69m18 0h15m-138 9h101m50 0h165"/>
+      <use href="#ripples" x="587" y="250"/>
+      <use href="#ripples" x="748" y="248"/>
+    </g>
+    <g class="swell" style="--period: 4s; --phase: -1s">
+      <use href="#ripples" x="650" y="267"/>
+      <use href="#ripples" x="791" y="265"/>
+      <path d="M550 257h22m103 24h29m-16 6h16"/>
+    </g>
+    <g class="swell" style="--period: 8s; --phase: -4.5s">
+      <use href="#ripples" x="713" y="285"/>
+      <use href="#ripples" x="823" y="301"/>
+      <path d="M755 302h48m-37 8h18m20 9h79"/>
+    </g>
+    <path class="foam" d="M562 252q23-6 46 0t46 0t46 0M662 278q21-7 42 0t42 0t42 0M729 296q29-8 58 0t58 0t58 0" stroke-width="1.6"/>
+    <g id="reflection" stroke="#bd4a2f" stroke-width="3">
+      <path class="swell" style="--period: 3s; --phase: -.3s" d="M737 245h104m-92 7h36m13 1h30m-72 6h62"/>
+      <path class="swell" style="--period: 4s; --phase: -2s" d="M787 266h34m-23 7h14m-40 2h13m17 8h20m-25 8h8"/>
+    </g>
   </g>
-  <path d="M737 245h104m-92 7h36m13 1h30m-72 6h62m-31 7h34m-23 7h14m-40 2h13" stroke="#bd4a2f" stroke-width="3"/>
   <g class="ink">
-    <path d="M641 228q27 5 56-2l-9 9h-37zM662 225l2-32 2 32zM667 195l18 27h-18z"/>
-    <path d="M661 202l-14 22 13-2z" fill="url(#hatch)"/>
-    <use href="#palm" transform="translate(974 165) scale(.86)"/>
-    <use href="#palm" transform="translate(1050 118) rotate(8) scale(1.3)"/>
-    <use href="#palm" transform="translate(1004 186) scale(.64)"/>
-    <use href="#palm" transform="translate(838 191) scale(.54)"/>
+    <g id="boat">
+      <g>
+        <path d="M641 228q27 5 56-2l-9 9h-37zM662 225l2-32 2 32zM667 195l18 27h-18z"/>
+        <path d="M661 202l-14 22 13-2z" fill="url(#hatch)"/>
+      </g>
+    </g>
+    <use href="#palm" transform="translate(974 165) scale(.86)" style="--phase: -1s; --breeze: 4s"/>
+    <use href="#palm" transform="translate(1050 118) rotate(8) scale(1.3)" style="--phase: -1.7s; --breeze: 6s"/>
+    <use href="#palm" transform="translate(1004 186) scale(.64)" style="--phase: -2s; --breeze: 3s"/>
+    <use href="#palm" transform="translate(838 191) scale(.54)" style="--phase: -2.5s; --breeze: 4s"/>
+  </g>
+  <g fill="none" stroke="#ad4228" stroke-width="1.6" stroke-linecap="round">
+    <path class="wind" style="--phase: -1s" pathLength="100" d="M916 117q33 5 56-3c26-9 15-22 8-15s-1 14 21 12"/>
+    <path class="wind" style="--phase: -3.6s" pathLength="100" d="M919 204q24-8 47 0t64 1"/>
+    <path class="wind" style="--phase: -4s" pathLength="100" d="M950 217q23 4 52-3"/>
+  </g>
+  <g transform="translate(889 55) scale(1 .26)">
+    <path class="beam" d="M0-8 -268-104Q-302 0-268 104L0 8Z" fill="url(#light)"/>
   </g>
   <g transform="translate(889 0)" stroke="currentColor" stroke-linejoin="round" stroke-width="2">
     <path class="paper" d="M-18 78h36l9 169h-54Z"/>
@@ -79,8 +233,9 @@
     <path d="M-6 49v15M6 49v15M-27 73V62h54v11M-20 62v11m10-11v11M0 62v11m10-11v11m10-11v11" fill="none"/>
     <path class="paper" d="M-51 229h62v18h-62zM11 218h43v29H11z"/>
     <path d="M-44 238h48m15-11h29m-29 10h29" stroke-width="5" stroke-dasharray="6 4"/>
+    <circle class="halo" cy="55" r="28" fill="url(#glow)" stroke="none"/>
   </g>
   <path class="ink" d="M802 245l18-5 8 2 13-4 31 5 17-3 9 2 51-7 9 3 11-9 18 3 10-7 22 2 14-8 17 4 10-4 20-6v123H947l-17-11-28-3 22-8 44-5-37-13-39-5-24-9 54-7 19-7-40-9-76-7Z"/>
-  <path d="M840 249h107l23-5h90m-150 11h69l22-5h52m-115 37 48 9 54 3m-95 17 57 7" fill="none" stroke="#f4eedf" opacity=".6"/>
+  <path class="foam shore" d="M840 249h107l23-5h90m-150 11h69l22-5h52m-115 37 48 9 54 3m-95 17 57 7" fill="none" stroke="#f4eedf" opacity=".6"/>
   <text x="1050" y="280" text-anchor="end" class="paper" font-family="Georgia, serif" font-style="italic" font-size="21">Chennai</text>
 </svg>

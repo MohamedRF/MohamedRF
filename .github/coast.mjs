@@ -56,7 +56,7 @@ export function renderCoast(weeks) {
     return `    <rect x="${x}" y="${155 - height}" width="10" height="${height}" ${color}/>`;
   });
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="880" height="200" viewBox="0 0 880 200">
+  return `<svg xmlns="http://www.w3.org/2000/svg" id="still" width="880" height="200" viewBox="0 0 880 200">
   <title>${label} over ${weeks.length} calendar weeks</title>
   <desc>Weekly active days from oldest to newest. ${weeks.join(', ')}. Terracotta bars mark seven active days.</desc>
   <style>
@@ -69,7 +69,7 @@ export function renderCoast(weeks) {
       .accent { fill: #ff9868 }
     }
     @media (prefers-reduced-motion: no-preference) {
-      .boat { animation: sail 4.8s ease-out }
+      svg:not(:target) .boat { animation: sail 10s ease-in-out infinite alternate }
       @keyframes sail {
         from { transform: translate(-90px, 0) }
         45% { transform: translate(-49px, -2px) }

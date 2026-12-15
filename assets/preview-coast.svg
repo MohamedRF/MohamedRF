@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="200" viewBox="0 0 880 200">
-  <title>244 active days over 53 calendar weeks</title>
-  <desc>Weekly active days from oldest to newest. 5, 2, 0, 4, 3, 6, 4, 3, 3, 5, 4, 4, 6, 6, 3, 5, 4, 4, 1, 4, 3, 5, 3, 4, 5, 3, 5, 5, 6, 6, 5, 5, 6, 7, 5, 6, 6, 6, 7, 6, 6, 6, 6, 0, 5, 6, 6, 4, 5, 6, 7, 6, 1. Terracotta bars mark seven active days.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" id="still" width="880" height="200" viewBox="0 0 880 200">
+  <title>245 active days over 53 calendar weeks</title>
+  <desc>Weekly active days from oldest to newest. 5, 2, 0, 4, 3, 6, 4, 3, 3, 5, 4, 4, 6, 6, 3, 5, 4, 4, 1, 4, 3, 5, 3, 4, 5, 3, 5, 5, 6, 6, 5, 5, 6, 7, 5, 6, 6, 6, 7, 6, 6, 6, 6, 0, 5, 6, 6, 4, 5, 6, 7, 6, 2. Terracotta bars mark seven active days.</desc>
   <style>
     svg { color: #302d27 }
     .paper { fill: #f4eedf }
@@ -11,7 +11,7 @@
       .accent { fill: #ff9868 }
     }
     @media (prefers-reduced-motion: no-preference) {
-      .boat { animation: sail 4.8s ease-out }
+      svg:not(:target) .boat { animation: sail 10s ease-in-out infinite alternate }
       @keyframes sail {
         from { transform: translate(-90px, 0) }
         45% { transform: translate(-49px, -2px) }
@@ -21,7 +21,7 @@
   </style>
   <rect class="paper" width="880" height="200" rx="5"/>
   <g fill="currentColor" font-family="Arial,sans-serif">
-    <text x="25" y="44" font-family="Georgia,serif" font-size="34">244 active days</text>
+    <text x="25" y="44" font-family="Georgia,serif" font-size="34">245 active days</text>
     <text x="26" y="70" font-size="19">Days with contributions per week</text>
     <circle class="accent" cx="800" cy="57" r="35"/>
     <path class="paper" d="M762 66h77v27h-77z"/>
@@ -81,7 +81,7 @@
     <rect x="797.75" y="101" width="10" height="54" opacity="0.88"/>
     <rect x="813.50" y="92" width="10" height="63" class="accent"/>
     <rect x="829.25" y="101" width="10" height="54" opacity="0.88"/>
-    <rect x="845.00" y="146" width="10" height="9" opacity="0.33"/>
+    <rect x="845.00" y="137" width="10" height="18" opacity="0.44"/>
     <g font-size="18">
       <text x="25" y="184">52 weeks ago</text>
       <text x="855" y="184" text-anchor="end">This week</text>

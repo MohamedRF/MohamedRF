@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 30">
+  <style>
+    svg { color: #302d27 }
+    .sun { fill: #bd4528 }
+    @media (prefers-color-scheme: dark) {
+      svg { color: #efe4ce }
+      .sun { fill: #ff9868 }
+    }
+  </style>
+  <path class="sun" d="M10 18a14 14 0 0 1 28 0Z"/>
+  <path d="M1 18h46M8 22h15m4 0h12m-24 4h16" stroke="currentColor" stroke-width="2"/>
+</svg>

@@ -1,22 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -5 428 124">
   <title>Enterprise engineering • I build academic platforms with sign-in and payment integrations.</title>
   <style>
-    svg { color: #332e27; font-family: 'Segoe UI', Arial, sans-serif }
-    .panel { fill: #faf7f0; stroke: #d9d3c8 }
-    .heading { fill: currentColor; font-family: Georgia, 'Times New Roman', serif }
-    .body { fill: #49453e }
-    .accent { color: #a13e25 }
+    svg { color: #302d27; font-family: 'Segoe UI', Arial, sans-serif }
+    .panel { fill: #f4eedf }
+    .heading { fill: currentColor; font-family: Georgia, serif }
+    .body { fill: currentColor }
+    .sun { fill: #cd5735 }
     @media (prefers-color-scheme: dark) {
-      svg { color: #f2eada }
-      .panel { fill: #201f1d; stroke: #45413a }
-      .body { fill: #d1cdc4 }
-      .accent { color: #e99875 }
+      svg { color: #efe4ce }
+      .panel { fill: #201f1d }
+      .sun { fill: #e68559 }
     }
   </style>
-  <rect class="panel" x="1" y="1" width="418" height="112" rx="4"/>
-  <g class="accent" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+  <rect class="panel" width="420" height="114" rx="5"/>
+  <circle class="sun" cx="67" cy="39" r="20"/>
+  <g fill="none" transform="translate(8 9) scale(.84)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
     <path d="M21 44 54 25 87 44ZM25 51h58M30 57v19m16-19v19m16-19v19m16-19v19M25 81h58m-63 6h68"/>
   </g>
-  <text x="106" y="36" font-size="22" font-weight="700" class="heading">Enterprise engineering</text>
+  <path d="M16 85h75M23 90h29m6 0h20M39 95h29" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  <text x="106" y="36" font-size="23" class="heading">Enterprise engineering</text>
   <text x="106" y="65" font-size="17" class="body">I build academic platforms with<tspan x="106" dy="23">sign-in and payment integrations.</tspan></text>
 </svg>
