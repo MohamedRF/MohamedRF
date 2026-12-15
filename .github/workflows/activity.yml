@@ -10,8 +10,6 @@ on:
       - .github/workflows/activity.yml
       - .github/coast.mjs
       - .github/coast.test.mjs
-      - .github/projects.mjs
-      - .github/projects.test.mjs
 
 permissions:
   contents: read
@@ -40,15 +38,11 @@ jobs:
           mkdir -p dist
           node .github/coast.mjs
 
-      - name: Fetch public project activity and releases
-        run: node .github/projects.mjs
-
-      - name: Publish profile graphics to output branch
+      - name: Publish Chennai Coast to output branch
         shell: bash
         run: |
           set -euo pipefail
           test -s dist/chennai-coast.svg
-          test -s dist/projects.svg
 
           output_dir="$(mktemp -d)"
           output_ref="$(git ls-remote --heads origin refs/heads/output)"
@@ -60,13 +54,13 @@ jobs:
             git -C "$output_dir" switch --orphan profile-output
           fi
 
-          cp dist/chennai-coast.svg dist/projects.svg "$output_dir/"
+          cp dist/chennai-coast.svg "$output_dir/"
           git -C "$output_dir" config user.name 'github-actions[bot]'
           git -C "$output_dir" config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git -C "$output_dir" add -- chennai-coast.svg projects.svg
+          git -C "$output_dir" add -- chennai-coast.svg
 
           if git -C "$output_dir" diff --cached --quiet; then
-            echo 'Profile graphics are unchanged.'
+            echo 'Chennai Coast is unchanged.'
             exit 0
           fi
 
