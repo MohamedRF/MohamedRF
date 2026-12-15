@@ -23,6 +23,8 @@
 </p>
 
 <p align="center">
+  <a href="https://mohamedrasikfarid.vercel.app/">Portfolio ↗</a>
+  &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/mohamedrasikfarid/">LinkedIn ↗</a>
   &nbsp;·&nbsp;
   <a href="mailto:mohamedrasikfarid.tech@gmail.com">Email ↗</a>
