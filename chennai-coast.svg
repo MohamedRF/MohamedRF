@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="200" viewBox="0 0 880 200">
+  <title>245 active days over 53 calendar weeks</title>
+  <desc>Weekly active days from oldest to newest. 5, 2, 0, 4, 3, 6, 4, 3, 3, 5, 4, 4, 6, 6, 3, 5, 4, 4, 1, 4, 3, 5, 3, 4, 5, 3, 5, 5, 6, 6, 5, 5, 6, 7, 5, 6, 6, 6, 7, 6, 6, 6, 6, 0, 5, 6, 6, 4, 5, 6, 7, 6, 2. Terracotta bars mark seven active days.</desc>
+  <style>
+    svg { color: #302d27 }
+    .paper { fill: #f4eedf }
+    .accent { fill: #bd4528 }
+    @media (prefers-color-scheme: dark) {
+      svg { color: #efe4ce }
+      .paper { fill: #201f1d }
+      .accent { fill: #ff9868 }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .boat { animation: sail 4.8s ease-out }
+      @keyframes sail {
+        from { transform: translate(-90px, 0) }
+        45% { transform: translate(-49px, -2px) }
+        to { transform: translate(0, 0) }
+      }
+    }
+  </style>
+  <rect class="paper" width="880" height="200" rx="5"/>
+  <g fill="currentColor" font-family="Arial,sans-serif">
+    <text x="25" y="44" font-family="Georgia,serif" font-size="34">245 active days</text>
+    <text x="26" y="70" font-size="19">Days with contributions per week</text>
+    <circle class="accent" cx="800" cy="57" r="35"/>
+    <path class="paper" d="M762 66h77v27h-77z"/>
+    <path d="M757 66h86m-73 5h42m3 0h30m-62 5h39m-53 0h10m13 6h11" fill="none" stroke="currentColor"/>
+    <path class="boat" d="M692 66h52l-8 5h-36zm26-4V26l21 36zm-4 0V37l-16 25z"/>
+    <path d="M524 40q7-2 12 3 6-8 15-6-10 2-15 10-4-5-12-7m35-14q4-1 8 3 4-6 10-5-7 2-10 8-3-5-8-6"/>
+    <path d="M25 155h830" stroke="currentColor" opacity=".55"/>
+    <rect x="26.00" y="110" width="10" height="45" opacity="0.77"/>
+    <rect x="41.75" y="137" width="10" height="18" opacity="0.44"/>
+    <rect x="57.50" y="153" width="10" height="2" opacity="0.25"/>
+    <rect x="73.25" y="119" width="10" height="36" opacity="0.66"/>
+    <rect x="89.00" y="128" width="10" height="27" opacity="0.55"/>
+    <rect x="104.75" y="101" width="10" height="54" opacity="0.88"/>
+    <rect x="120.50" y="119" width="10" height="36" opacity="0.66"/>
+    <rect x="136.25" y="128" width="10" height="27" opacity="0.55"/>
+    <rect x="152.00" y="128" width="10" height="27" opacity="0.55"/>
+    <rect x="167.75" y="110" width="10" height="45" opacity="0.77"/>
+    <rect x="183.50" y="119" width="10" height="36" opacity="0.66"/>
+    <rect x="199.25" y="119" width="10" height="36" opacity="0.66"/>
+    <rect x="215.00" y="101" width="10" height="54" opacity="0.88"/>
+    <rect x="230.75" y="101" width="10" height="54" opacity="0.88"/>
+    <rect x="246.50" y="128" width="10" height="27" opacity="0.55"/>
+    <rect x="262.25" y="110" width="10" height="45" opacity="0.77"/>
+    <rect x="278.00" y="119" width="10" height="36" opacity="0.66"/>
+    <rect x="293.75" y="119" width="10" height="36" opacity="0.66"/>
+    <rect x="309.50" y="146" width="10" height="9" opacity="0.33"/>
+    <rect x="325.25" y="119" width="10" height="36" opacity="0.66"/>
+    <rect x="341.00" y="128" width="10" height="27" opacity="0.55"/>
+    <rect x="356.75" y="110" width="10" height="45" opacity="0.77"/>
+    <rect x="372.50" y="128" width="10" height="27" opacity="0.55"/>
+    <rect x="388.25" y="119" width="10" height="36" opacity="0.66"/>
+    <rect x="404.00" y="110" width="10" height="45" opacity="0.77"/>
+    <rect x="419.75" y="128" width="10" height="27" opacity="0.55"/>
+    <rect x="435.50" y="110" width="10" height="45" opacity="0.77"/>
+    <rect x="451.25" y="110" width="10" height="45" opacity="0.77"/>
+    <rect x="467.00" y="101" width="10" height="54" opacity="0.88"/>
+    <rect x="482.75" y="101" width="10" height="54" opacity="0.88"/>
+    <rect x="498.50" y="110" width="10" height="45" opacity="0.77"/>
+    <rect x="514.25" y="110" width="10" height="45" opacity="0.77"/>
+    <rect x="530.00" y="101" width="10" height="54" opacity="0.88"/>
+    <rect x="545.75" y="92" width="10" height="63" class="accent"/>
+    <rect x="561.50" y="110" width="10" height="45" opacity="0.77"/>
+    <rect x="577.25" y="101" width="10" height="54" opacity="0.88"/>
+    <rect x="593.00" y="101" width="10" height="54" opacity="0.88"/>
+    <rect x="608.75" y="101" width="10" height="54" opacity="0.88"/>
+    <rect x="624.50" y="92" width="10" height="63" class="accent"/>
+    <rect x="640.25" y="101" width="10" height="54" opacity="0.88"/>
+    <rect x="656.00" y="101" width="10" height="54" opacity="0.88"/>
+    <rect x="671.75" y="101" width="10" height="54" opacity="0.88"/>
+    <rect x="687.50" y="101" width="10" height="54" opacity="0.88"/>
+    <rect x="703.25" y="153" width="10" height="2" opacity="0.25"/>
+    <rect x="719.00" y="110" width="10" height="45" opacity="0.77"/>
+    <rect x="734.75" y="101" width="10" height="54" opacity="0.88"/>
+    <rect x="750.50" y="101" width="10" height="54" opacity="0.88"/>
+    <rect x="766.25" y="119" width="10" height="36" opacity="0.66"/>
+    <rect x="782.00" y="110" width="10" height="45" opacity="0.77"/>
+    <rect x="797.75" y="101" width="10" height="54" opacity="0.88"/>
+    <rect x="813.50" y="92" width="10" height="63" class="accent"/>
+    <rect x="829.25" y="101" width="10" height="54" opacity="0.88"/>
+    <rect x="845.00" y="137" width="10" height="18" opacity="0.44"/>
+    <g font-size="18">
+      <text x="25" y="184">52 weeks ago</text>
+      <text x="855" y="184" text-anchor="end">This week</text>
+      <rect x="381" y="172" width="10" height="10" class="accent"/>
+      <text x="400" y="184">All 7 days</text>
+    </g>
+  </g>
+</svg>
