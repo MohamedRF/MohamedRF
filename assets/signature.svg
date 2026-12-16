@@ -1,22 +1,87 @@
-<svg xmlns="http://www.w3.org/2000/svg" id="still" viewBox="0 0 880 130">
-  <title>MRF — Chennai</title>
+<svg xmlns="http://www.w3.org/2000/svg" id="still" viewBox="0 0 880 190" role="img" aria-labelledby="title desc">
+  <title id="title">MRF — சென்னை</title>
+  <desc id="desc">A train passes Chennai Central, traffic crosses Napier Bridge, and a kolam frames the MRF signature. The sun rises over a fishing boat and the Schmidt Memorial at Besant Nagar.</desc>
   <style>
-    svg { color: #272822 }
-    .paper { fill: #f4eedf }
-    .rust { fill: #cd5735 }
+    svg { color: #272822; --paper: #f4eedf; --rust: #cd5735; --accent: #ac4026 }
+    .paper { fill: var(--paper) }
+    .rust { fill: var(--rust) }
+    .line { fill: none; stroke: currentColor }
+    .trim { fill: none; stroke: var(--paper) }
+    .red-line { fill: none; stroke: var(--accent) }
     @media (prefers-color-scheme: dark) {
-      svg { color: #efe4ce }
-      .paper { fill: #201f1d }
-      .rust { fill: #e68559 }
+      svg { color: #efe4ce; --paper: #201f1d; --rust: #e68559; --accent: #ff9868 }
     }
     @media (prefers-reduced-motion: no-preference) {
-      svg:not(:target) .sea { animation: drift 6s ease-in-out infinite alternate }
-      @keyframes drift { to { transform: translateX(13px) } }
-      svg:not(:target) .ink { stroke-dasharray: 1; animation: write 1.6s ease-out }
-      @keyframes write { from { stroke-dashoffset: 1 } to { stroke-dashoffset: 0 } }
+      /* The train and road traffic travel behind the edges of their clips. */
+      svg:not(:target) .train { animation: depart 24s linear infinite }
+      @keyframes depart {
+        0% { transform: translateX(-201px) }
+        25%, 100% { transform: translateX(218px) }
+      }
+      svg:not(:target) .minute { animation: turn 24s linear infinite }
+      @keyframes turn { to { transform: rotate(360deg) } }
+      svg:not(:target) .traffic { animation: cross 24s linear infinite }
+      @keyframes cross {
+        0%, 25% { transform: translateX(-110px) }
+        50%, 100% { transform: translateX(172px) }
+      }
+      /* A permanent ink layer keeps the signature readable during tracing. */
+      svg:not(:target) .tracing { stroke-dasharray: 1; animation: trace 24s ease-in-out infinite }
+      svg:not(:target) .knots { animation-delay: 2.5s }
+      @keyframes trace {
+        0%, 46%, 64%, 100% { opacity: 1; stroke-dashoffset: 0 }
+        49% { opacity: 0; stroke-dashoffset: 0 }
+        50% { opacity: 0; stroke-dashoffset: 1 }
+        51% { opacity: 1 }
+      }
+      svg:not(:target) .sun { animation: sunrise 24s ease-in-out infinite }
+      @keyframes sunrise {
+        0%, 100% { transform: translateY(0) }
+        75% { transform: translateY(65px) }
+      }
+      svg:not(:target) .glint { animation: reflect 24s ease-in-out infinite }
+      @keyframes reflect { 75% { opacity: .15 } }
+
+      /* Ambient cycles divide evenly into the scene's 24 seconds. */
+      svg:not(:target) .ripples { animation: drift 4s ease-in-out infinite alternate }
+      svg:not(:target) .glint path { animation: drift 3s ease-in-out -2s infinite alternate-reverse }
+      @keyframes drift { to { transform: translateX(9px) } }
+      svg:not(:target) .fishing { animation: sail 12s ease-in-out infinite alternate }
+      @keyframes sail { from { transform: translateX(-10px) } to { transform: translateX(48px) } }
+      svg:not(:target) .hull { animation: bob 3s ease-in-out infinite }
+      @keyframes bob {
+        25% { transform: translateY(-2px) rotate(3deg) }
+        75% { transform: translateY(1px) rotate(-3deg) }
+      }
+      svg:not(:target) .palm { transform-origin: 0 100px; animation: sway 6s ease-in-out infinite }
+      svg:not(:target) .small { animation-delay: -2s }
+      @keyframes sway {
+        35% { transform: rotate(3deg) }
+        70% { transform: rotate(-2deg) }
+      }
+      svg:not(:target) .gull { animation: glide var(--time) linear var(--phase) infinite }
+      @keyframes glide {
+        0% { opacity: 0; transform: translate(-38px, 15px) }
+        16%, 84% { opacity: 1 }
+        45% { transform: translate(40px, -6px) rotate(-8deg) }
+        100% { opacity: 0; transform: translate(151px, 5px) rotate(9deg) }
+      }
     }
   </style>
   <defs>
+    <clipPath id="frame"><rect width="880" height="190" rx="5"/></clipPath>
+    <clipPath id="track"><path d="M0 110h153v34H0z"/></clipPath>
+    <clipPath id="road"><path d="M153 100h162v23H153z"/></clipPath>
+    <clipPath id="sky"><path d="M560 0h320v131H560z"/></clipPath>
+    <pattern id="dots" width="3" height="3" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r=".7" fill="#272822"/>
+    </pattern>
+    <pattern id="hatch" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path d="M0 4 4 0" stroke="currentColor" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="lattice" width="4" height="5" patternUnits="userSpaceOnUse">
+      <path d="M1 1h2v3H1z" fill="currentColor"/>
+    </pattern>
     <path id="frond" d="M0 0Q15-34 53-18L43-18l5 3-10-3 5 5-11-6 4 5-10-5 4 4-8-2 3 4-8-2 3 3-7-1 1 3Z"/>
     <g id="fronds">
       <use href="#frond"/><use href="#frond" transform="rotate(40)"/>
@@ -33,22 +98,179 @@
         <use href="#fronds"/>
       </g>
     </g>
+    <path id="mark" pathLength="1" stroke-width="3.5" d="M168 69Q189 64 209 21L197 65Q219 28 232 15Q210 87 231 61L260 17 239 71M244 34C268 2 311 17 254 46Q269 44 280 72M279 68Q292 35 310 15M281 28Q315 12 352 13M278 49L323 38M204 85Q260 67 337 66"/>
+    <path id="bird" d="M-15 0Q-5-3 0 3Q5-6 16-5Q5-2 1 8Q-6 0-15 0Z"/>
+    <g id="bay">
+      <path d="M0 0v-15q6-13 12 0V0Z"/>
+      <path class="trim" stroke-width="2" d="M0 0v-15q6-13 12 0V0M6 0v-15"/>
+    </g>
+    <g id="gable">
+      <path class="rust" d="M-14 0V-28L0-42l14 14V0Z"/>
+      <path class="trim" stroke-width="2" d="M-14 0V-28L0-42l14 14V0"/>
+      <path d="M-17-28 0-46l17 18-2 1L0-41l-15 14Z"/>
+      <circle class="paper" cy="-30" r="4"/>
+      <use href="#bay" x="-6"/>
+    </g>
+    <g id="coach">
+      <rect width="73" height="20" rx="3" class="paper" stroke="currentColor" stroke-width="1.7"/>
+      <path d="M1 13h71v5H1z" class="rust"/>
+      <path d="M5 4h8v6H5zm11 0h8v6h-8zm11 0h8v6h-8zm21 0h8v6h-8zm11 0h8v6h-8zM38 3h7v16h-7zM7 20h12v3H7zm46 0h12v3H53z"/>
+    </g>
+    <g id="span">
+      <path class="line" stroke-width="2" d="M9 1v-16m9 16v-24m9 24v-26m9 26v-24m9 24v-16"/>
+      <path id="arch" class="line" stroke-width="7" d="M0 2Q27-52 54 2"/>
+      <use href="#arch" style="color:var(--paper)" stroke-dasharray="6 6"/>
+      <path d="M-4 3h8l2 21H-6z"/>
+      <path class="trim" d="M0 7v14" stroke-width="2"/>
+    </g>
+    <path id="knot" pathLength="1" d="M-6-18C-14-26-26-14-18-6L6 18C14 26 26 14 18 6ZM6-18C14-26 26-14 18-6L-6 18C-14 26-26 14-18 6ZM-6-18Q0-30 6-18L18-6Q30 0 18 6L6 18Q0 30-6 18L-18 6Q-30 0-18-6Z"/>
+    <g id="kolam">
+      <path d="M-13-12h2m10 0h2m10 0h2M-13 0h2m10 0h2m10 0h2M-13 12h2m10 0h2m10 0h2" stroke-width="3" stroke="currentColor"/>
+      <use href="#knot" opacity=".32"/>
+    </g>
   </defs>
-  <rect class="paper" width="880" height="130" rx="5"/>
-  <g fill="currentColor">
-    <path class="rust" d="M684 85a54 54 0 0 1 108 0Z"/>
-    <path d="M0 60l25 7 7-3 27 11 15-5 35 9 53 4 31 7-69 7 27 6-77 9 26 2 31 16H0Z"/>
-    <use href="#palm" transform="translate(69 31) scale(.59)"/>
-    <use href="#palm" transform="translate(118 48) scale(.41) rotate(15)"/>
-    <path d="M195 43q8-4 15 3 7-9 19-7-11 2-18 12-7-7-16-8m47-18q7-1 11 4 4-7 13-6-9 2-12 9-5-5-12-7"/>
-    <path d="M619 81h48l-9 6h-32zm20-3V43l21 35zm-4 0V54l-12 24z"/>
-    <path stroke="currentColor" fill="none" d="M150 85h183m209 0h338"/>
-    <path class="sea" stroke="currentColor" fill="none" d="M148 93h34m9 0h50m13 0h26m-112 6h55m12 0h64m-120 7h47m37 0h19M575 92h54m8 0h27m8 0h52m18 0h84m-223 6h38m12 0h52m10 0h116m-210 8h68m54 0h36m9 0h55m-195 8h62m7 0h80"/>
-    <path stroke="#cd5735" stroke-width="3" d="M694 92h88m-67 6h45m-37 7h43m-37 8h16"/>
-  </g>
-  <g transform="translate(180 14)" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
-    <defs><path id="mark" pathLength="1" stroke-width="3.5" d="M168 69Q189 64 209 21L197 65Q219 28 232 15Q210 87 231 61L260 17 239 71M244 34C268 2 311 17 254 46Q269 44 280 72M279 68Q292 35 310 15M281 28Q315 12 352 13M278 49L323 38M204 85Q260 67 337 66"/></defs>
-    <use href="#mark" opacity=".45"/>
-    <use href="#mark" class="ink"/>
+
+  <rect width="880" height="190" rx="5" class="paper"/>
+  <g clip-path="url(#frame)" fill="currentColor">
+    <!-- Chennai Central -->
+    <path class="line" opacity=".5" d="M0 52h42m-32-6h23m79 5h52m-38-6h66m-49-6h22M201 75h62m-39-5h22"/>
+    <use href="#bird" transform="translate(216 41) scale(.72)"/>
+    <use href="#bird" transform="translate(241 31) scale(.42)"/>
+    <path d="M0 81 15 64h122l15 21v36H0Z"/>
+    <path class="rust" d="M0 81h151v55H0z"/>
+    <path class="trim" stroke-width="3" d="M0 81h150M0 110h153"/>
+    <use href="#gable" x="17" y="110"/>
+    <use href="#bay" x="37" y="110"/>
+    <use href="#bay" x="105" y="110"/>
+    <use href="#gable" x="136" y="110"/>
+    <g transform="translate(77 0)">
+      <path class="rust" d="M-23 38h46v77h-46z"/>
+      <path d="M-19 36-4 16h8l15 20ZM-26 39l5-15 5 15zm42 0 5-15 5 15zM-1 17V7h2v10Z"/>
+      <path d="M0 16 7 36h12L4 16Z" class="rust"/>
+      <path class="trim" stroke-width="3" d="M-25 39h50m-50 31h50M-20 41v72m40-72v72M-24 78h48"/>
+      <path d="M-26 36h52v3h-52zm0 35h52v3h-52z"/>
+      <circle cy="55" r="12" class="paper" stroke="currentColor" stroke-width="2"/>
+      <g transform="translate(0 55)" class="line" stroke-width="2.2" stroke-linecap="round">
+        <path d="M0 0-5-3"/>
+        <path class="minute" d="M0 1 3-8"/>
+      </g>
+      <use href="#bay" x="-14" y="106"/>
+      <use href="#bay" x="2" y="106"/>
+    </g>
+    <path d="M0 114h152v25H0z"/>
+    <path class="trim" stroke-width="14" stroke-dasharray="3 9" d="M5 126h148"/>
+    <g clip-path="url(#track)">
+      <g class="train">
+        <g transform="translate(-38 116)">
+          <use href="#coach"/>
+          <use href="#coach" x="75"/>
+          <use href="#coach" x="150"/>
+          <path class="line" stroke-width="1.5" d="M163 0l-8-5h14l-6 5"/>
+          <path class="paper" stroke="currentColor" stroke-width="2" d="M215 0h10l9 13v7h-19Z"/>
+          <path d="M219 3h5l5 8h-10Z"/>
+          <path class="rust" d="M214 13h19v5h-19z"/>
+        </g>
+      </g>
+    </g>
+    <path d="M0 139h175l14 6-33 6-72 3 49 6-71 7 23 5L0 190Z"/>
+    <path class="trim" d="M0 142h153m-143 5h66m6 0h39M0 161h52" opacity=".75"/>
+
+    <!-- Napier Bridge -->
+    <g clip-path="url(#road)">
+      <g class="traffic">
+        <g transform="translate(166 107)">
+          <path class="rust" d="M0 12V6l4-6h14l6 6 6 2v4Z"/>
+          <path d="M6 2h4v4H4zm6 0h5l4 4h-9z"/>
+          <circle cx="6" cy="12" r="3"/><circle cx="24" cy="12" r="3"/>
+          <path d="M60 1h12l6 7h3v5H58V6z"/>
+          <path class="paper" d="M63 4h4v5h-4zm6 0h2l4 5h-6z"/>
+          <circle cx="62" cy="13" r="2.5"/><circle cx="77" cy="13" r="2.5"/>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(153 122)">
+      <use href="#span"/><use href="#span" x="54"/><use href="#span" x="108"/>
+      <path d="M-6-1h173v8H-6zm-1 6H7l4 18H-7zm165 0h8l2 17h-12Z"/>
+      <path class="trim" stroke-width="2.5" stroke-dasharray="8 5" d="M-4 3h169"/>
+    </g>
+    <path d="M281 149l25-7 21-1 12 6-5 4 19 3-39 2-21-4Z"/>
+    <path class="line" d="M154 146h180"/>
+    <path class="line ripples" stroke-width="1.3" d="M171 151h36m8 0h23m14 0h21m-144 6h59m10 0h31m20 0h34m-165 7h36m8 0h42m45 0h64m-221 6h37m15 0h23m50 0h41m49 0h22M54 177h52m77-1h35"/>
+    <path class="line" stroke-width="3" d="M196 150h21m36 0h18m-70 5h10m41 0h16m-68 6h16m49 0h10m-72 7h7" opacity=".5"/>
+
+    <!-- MRF and the hand-lettered சென்னை between two pulli kolams. -->
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <g transform="translate(154 16) scale(1.1)" stroke="currentColor">
+        <use href="#mark" opacity=".52"/>
+        <use href="#mark" class="tracing"/>
+      </g>
+      <g class="red-line" stroke-width="2.1">
+        <g transform="translate(351 123) scale(.79)">
+          <use href="#kolam"/>
+          <use class="tracing knots" href="#knot"/>
+        </g>
+        <g transform="translate(529 123) scale(.79)">
+          <use href="#kolam"/>
+          <use class="tracing knots" href="#knot"/>
+        </g>
+        <g transform="translate(383.5 115)" stroke-width="2.2">
+          <path d="M15 17V9C15-2 0-2 0 9C0 18 10 20 10 14C10 10 4 10 4 14Q4 17 7 17M19 5H31M20 5V11M31 11H21C15 11 17 17 22 17Q26 17 26 13V5"/>
+          <path id="na" d="M59 5H51C42 5 41 17 46 17C51 17 50 5 41 5C32 5 32 17 37 17C41 17 41 11 37 11Q34 11 34 14M55 5V17"/>
+          <circle cx="46" cy=".2" r="1.65" fill="var(--accent)" stroke="none"/>
+          <path d="M83 17C89 5 78 2 73 7C69 11 69 17 73 17C78 17 77 5 68 5C59 5 59 17 64 17C68 17 68 11 64 11Q61 11 61 14"/>
+          <use href="#na" x="54"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- Besant Nagar, looking across the water towards the memorial. -->
+    <g clip-path="url(#sky)">
+      <g class="sun">
+        <circle class="rust" cx="692" cy="106" r="59"/>
+        <circle cx="692" cy="106" r="59" fill="url(#dots)" opacity=".48"/>
+      </g>
+    </g>
+    <g transform="translate(596 49)">
+      <g class="gull" style="--time:12s;--phase:-2s"><use href="#bird" transform="scale(.92)"/></g>
+    </g>
+    <g transform="translate(601 76)">
+      <g class="gull" style="--time:8s;--phase:-4s"><use href="#bird" transform="scale(.65)"/></g>
+    </g>
+    <g transform="translate(624 23)">
+      <g class="gull" style="--time:24s;--phase:-14s"><use href="#bird" transform="scale(.47)"/></g>
+    </g>
+    <path class="line" d="M562 131h318"/>
+    <g transform="translate(608 138)">
+      <g class="fishing">
+        <g class="hull">
+          <path d="M-30-5Q-6 0 27-6L16 3h-34ZM-6-8v-36L17-8Z"/>
+          <path d="M-10-35v27h-16Z" fill="url(#hatch)"/>
+          <path class="rust" d="M-8-45l-12 3 12 3Z"/>
+        </g>
+        <path class="line" d="M-27 8h45m-31 4h14"/>
+      </g>
+    </g>
+    <path class="line ripples" stroke-width="1.2" d="M561 138h23m35 0h80m8 0h74m-223 6h41m14 0h28m9 0h20m18 0h66m-179 6h67m15 0h69m9 0h69m-274 6h39m11 0h28m16 0h21m13 0h64m17 0h45m-226 7h56m19 0h55m11 0h75m-186 7h43m26 0h60m8 0h29m-145 6h58m7 0h21" opacity=".73"/>
+    <g class="glint red-line" stroke-width="3">
+      <path d="M645 136h80m-75 7h58m-22 6h40m-61 6h31m-12 7h22m-33 6h19m-7 8h11"/>
+    </g>
+    <g transform="translate(854 51) scale(.96)">
+      <use href="#palm" class="palm"/>
+    </g>
+    <g transform="translate(812 77) rotate(14) scale(.65)">
+      <use href="#palm" class="palm small"/>
+    </g>
+    <g transform="translate(763 138)" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+      <path class="paper" d="M-49 0l5-40 31-3v-15l27-3 7 3v16l28 1 3 41Z"/>
+      <path d="M14-60l7 2v57h-7Z" fill="url(#hatch)"/>
+      <path class="line" d="M-13-53 14-56M-13-43V0m27-60V0M-44-37l31-2m34 0 28 1"/>
+      <path d="M-40-33h23v27h-26zM25-34h20l2 28H25Z" fill="url(#lattice)" stroke="none"/>
+      <path class="line" d="M-9 0v-29a9 9 0 0 1 18 0V0M-9-45H9"/>
+      <path d="M-6-1v-27a6 6 0 0 1 12 0V-1Z" stroke="none"/>
+      <path d="M-4-16h8v9h-8Z" class="paper" stroke="none"/>
+      <path d="M-53-2H55v4H-53Z"/>
+    </g>
+    <path d="M880 119l-32 10-12-3-36 12-67-1-44 7 70 4 23 7-31 5 50 9-19 7 28 3-19 11h89Z"/>
+    <path class="trim" d="M724 144h71m9 0h33m-52 5h61m-50 8h20m-36 6h53m-26 12h64" opacity=".75"/>
   </g>
 </svg>

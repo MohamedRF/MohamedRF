@@ -6,7 +6,8 @@ Open [preview.html](./preview.html) locally. It mirrors the [README](./README.md
 
 - Mirror the README in the preview's main element. Use `assets/preview-coast.svg` for the local chart. Refresh that snapshot with chennai-coast.svg from the output branch.
 - Update both the header and footer when changing contact links.
-- The Chennai banner, section icons, cards, chart and signature adapt to the system theme. The banner loops every 24 seconds. Each animated illustration has a reduced-motion picture source that uses the same SVG with the `#still` fragment.
+- The Chennai banner, section icons, cards, chart and signature adapt to the system theme. The banner and signature each loop every 24 seconds. Each animated illustration has a reduced-motion picture source that uses the same SVG with the `#still` fragment.
+- The [Komarev counter](https://github.com/antonkomarev/github-profile-views-counter) tracks profile views for `MohamedRF`, including repeat requests. The preview uses a snapshot in `assets/preview-views.svg` so local reloads do not count as views.
 - The technology icons are from [Devicon v2.18.0](https://github.com/devicons/devicon/tree/v2.18.0) under the [MIT license](./assets/devicon/LICENSE). The Rust icon includes a light fill for dark mode.
 
 ## Daily activity

@@ -113,5 +113,9 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/signature.svg#still" /><img src="./assets/signature.svg" width="100%" alt="MRF — Chennai" /></picture>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/signature.svg#still" /><img src="./assets/signature.svg" width="100%" alt="MRF — சென்னை. Chennai Central, Napier Bridge, a kolam and the Schmidt Memorial at Besant Nagar Beach." /></picture>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=MohamedRF&amp;label=Profile%20views&amp;color=ac4026&amp;style=flat" height="20" alt="Profile views" />
 </p>
