@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" id="still" viewBox="0 0 880 190" role="img" aria-labelledby="title desc">
-  <title id="title">MRF — சென்னை</title>
-  <desc id="desc">A train passes Chennai Central, traffic crosses Napier Bridge, and a kolam frames the MRF signature. The sun rises over a fishing boat and the Schmidt Memorial at Besant Nagar.</desc>
+  <title id="title">MRF — Chennai</title>
+  <desc id="desc">A train passes Chennai Central and traffic crosses Napier Bridge beside the MRF signature. The sun rises over a fishing boat and the Schmidt Memorial at Besant Nagar.</desc>
   <style>
     svg { color: #272822; --paper: #f4eedf; --rust: #cd5735; --accent: #ac4026 }
     .paper { fill: var(--paper) }
@@ -27,7 +27,6 @@
       }
       /* A permanent ink layer keeps the signature readable during tracing. */
       svg:not(:target) .tracing { stroke-dasharray: 1; animation: trace 24s ease-in-out infinite }
-      svg:not(:target) .knots { animation-delay: 2.5s }
       @keyframes trace {
         0%, 46%, 64%, 100% { opacity: 1; stroke-dashoffset: 0 }
         49% { opacity: 0; stroke-dashoffset: 0 }
@@ -123,11 +122,6 @@
       <path d="M-4 3h8l2 21H-6z"/>
       <path class="trim" d="M0 7v14" stroke-width="2"/>
     </g>
-    <path id="knot" pathLength="1" d="M-6-18C-14-26-26-14-18-6L6 18C14 26 26 14 18 6ZM6-18C14-26 26-14 18-6L-6 18C-14 26-26 14-18 6ZM-6-18Q0-30 6-18L18-6Q30 0 18 6L6 18Q0 30-6 18L-18 6Q-30 0-18-6Z"/>
-    <g id="kolam">
-      <path d="M-13-12h2m10 0h2m10 0h2M-13 0h2m10 0h2m10 0h2M-13 12h2m10 0h2m10 0h2" stroke-width="3" stroke="currentColor"/>
-      <use href="#knot" opacity=".32"/>
-    </g>
   </defs>
 
   <rect width="880" height="190" rx="5" class="paper"/>
@@ -198,28 +192,11 @@
     <path class="line ripples" stroke-width="1.3" d="M171 151h36m8 0h23m14 0h21m-144 6h59m10 0h31m20 0h34m-165 7h36m8 0h42m45 0h64m-221 6h37m15 0h23m50 0h41m49 0h22M54 177h52m77-1h35"/>
     <path class="line" stroke-width="3" d="M196 150h21m36 0h18m-70 5h10m41 0h16m-68 6h16m49 0h10m-72 7h7" opacity=".5"/>
 
-    <!-- MRF and the hand-lettered சென்னை between two pulli kolams. -->
+    <!-- MRF signature -->
     <g fill="none" stroke-linecap="round" stroke-linejoin="round">
       <g transform="translate(154 16) scale(1.1)" stroke="currentColor">
         <use href="#mark" opacity=".52"/>
         <use href="#mark" class="tracing"/>
-      </g>
-      <g class="red-line" stroke-width="2.1">
-        <g transform="translate(351 123) scale(.79)">
-          <use href="#kolam"/>
-          <use class="tracing knots" href="#knot"/>
-        </g>
-        <g transform="translate(529 123) scale(.79)">
-          <use href="#kolam"/>
-          <use class="tracing knots" href="#knot"/>
-        </g>
-        <g transform="translate(383.5 115)" stroke-width="2.2">
-          <path d="M15 17V9C15-2 0-2 0 9C0 18 10 20 10 14C10 10 4 10 4 14Q4 17 7 17M19 5H31M20 5V11M31 11H21C15 11 17 17 22 17Q26 17 26 13V5"/>
-          <path id="na" d="M59 5H51C42 5 41 17 46 17C51 17 50 5 41 5C32 5 32 17 37 17C41 17 41 11 37 11Q34 11 34 14M55 5V17"/>
-          <circle cx="46" cy=".2" r="1.65" fill="var(--accent)" stroke="none"/>
-          <path d="M83 17C89 5 78 2 73 7C69 11 69 17 73 17C78 17 77 5 68 5C59 5 59 17 64 17C68 17 68 11 64 11Q61 11 61 14"/>
-          <use href="#na" x="54"/>
-        </g>
       </g>
     </g>
 
